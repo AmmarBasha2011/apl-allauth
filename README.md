@@ -24,7 +24,7 @@ pip install django-allauth
 
 ## الكلمات اللي بتضيفها
 
-**157 عنصراً عربياً** (الدوال: 132، الثوابت: 25).
+**142 عنصراً عربياً** (الدوال: 117، الثوابت: 25).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -32,12 +32,6 @@ pip install django-allauth
 | `أول_أوث_اكاونت_اب_سيتينجس_اب_سيتينجس` | `allauth.account.app_settings.AppSettings` | دالة |
 | `أول_أوث_اكاونت_تشيكس_ادابتير_تشيك` | `allauth.account.checks.adapter_check` | دالة |
 | `أول_أوث_اكاونت_تشيكس_سيتينجس_تشيك` | `allauth.account.checks.settings_check` | دالة |
-| `أول_أوث_اكاونت_ميجراتيونس_0005_يميلادريس_يدكس_وبير_يميل_ميجراتيون` | `allauth.account.migrations.0005_emailaddress_idx_upper_email.Migration` | دالة |
-| `أول_أوث_اكاونت_ميجراتيونس_0006_يميلادريس_لوير_فورواردس` | `allauth.account.migrations.0006_emailaddress_lower.forwards` | دالة |
-| `أول_أوث_اكاونت_ميجراتيونس_0006_يميلادريس_لوير_ميجراتيون` | `allauth.account.migrations.0006_emailaddress_lower.Migration` | دالة |
-| `أول_أوث_اكاونت_ميجراتيونس_0008_يميلادريس_فريد_بريماري_يميل_فيكسوب_فورواردس` | `allauth.account.migrations.0008_emailaddress_unique_primary_email_fixup.forwards` | دالة |
-| `أول_أوث_اكاونت_ميجراتيونس_0008_يميلادريس_فريد_بريماري_يميل_فيكسوب_ميجراتيون` | `allauth.account.migrations.0008_emailaddress_unique_primary_email_fixup.Migration` | دالة |
-| `أول_أوث_اكاونت_ميجراتيونس_0009_يميلادريس_فريد_بريماري_يميل_ميجراتيون` | `allauth.account.migrations.0009_emailaddress_unique_primary_email.Migration` | دالة |
 | `أول_أوث_تيمبلاتيتاجس_الاوث_بارس_تاج` | `allauth.templatetags.allauth.parse_tag` | دالة |
 | `أول_أوث_تيمبلاتيتاجس_الاوث_دو_سلوت` | `allauth.templatetags.allauth.do_slot` | دالة |
 | `أول_أوث_تيمبلاتيتاجس_الاوث_دو_سيتفار` | `allauth.templatetags.allauth.do_setvar` | دالة |
@@ -60,16 +54,11 @@ pip install django-allauth
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_سنابتشات_كونستانتس_سكوب` | `allauth.socialaccount.providers.snapchat.constants.Scope` | دالة |
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_فاسيبوك_فورمس_فاسيبوك_كونيكت_فورم` | `allauth.socialaccount.providers.facebook.forms.FacebookConnectForm` | دالة |
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_فاسيبوك_لغة_جلب_افتراضي_لغة_كالابل` | `allauth.socialaccount.providers.facebook.locale.get_default_locale_callable` | دالة |
-| `أول_أوث_سوسيالاكاونت_بروفيديرس_وبينيد_ميجراتيونس_0001_ينيتيال_ميجراتيون` | `allauth.socialaccount.providers.openid.migrations.0001_initial.Migration` | دالة |
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_وث_2_وتيلس_جينيرات_كود_تشالينج` | `allauth.socialaccount.providers.oauth2.utils.generate_code_challenge` | دالة |
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_وث_2_ورلس_افتراضي_ورلباتيرنس` | `allauth.socialaccount.providers.oauth2.urls.default_urlpatterns` | دالة |
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_وث_وث_1_اوث_O_اوث_1` | `allauth.socialaccount.providers.oauth.oauth1_auth.OAuth1` | دالة |
 | `أول_أوث_سوسيالاكاونت_بروفيديرس_وث_ورلس_افتراضي_ورلباتيرنس` | `allauth.socialaccount.providers.oauth.urls.default_urlpatterns` | دالة |
 | `أول_أوث_سوسيالاكاونت_تشيكس_سيتينجس_تشيك` | `allauth.socialaccount.checks.settings_check` | دالة |
-| `أول_أوث_سوسيالاكاونت_ميجراتيونس_0003_يكسترا_بيانات_افتراضي_قاموس_ميجراتيون` | `allauth.socialaccount.migrations.0003_extra_data_default_dict.Migration` | دالة |
-| `أول_أوث_سوسيالاكاونت_ميجراتيونس_0004_اب_بروفيدير_يد_سيتينجس_ميجراتيون` | `allauth.socialaccount.migrations.0004_app_provider_id_settings.Migration` | دالة |
-| `أول_أوث_سوسيالاكاونت_ميجراتيونس_0005_سوسيالتوكين_نولابل_اب_ميجراتيون` | `allauth.socialaccount.migrations.0005_socialtoken_nullable_app.Migration` | دالة |
-| `أول_أوث_سوسيالاكاونت_ميجراتيونس_0006_التير_سوسيالاكاونت_يكسترا_بيانات_ميجراتيون` | `allauth.socialaccount.migrations.0006_alter_socialaccount_extra_data.Migration` | دالة |
 | `أول_أوث_كور_راتيليميت_استهلك` | `allauth.core.ratelimit.consume` | دالة |
 | `أول_أوث_كور_راتيليميت_استهلك_ور_429` | `allauth.core.ratelimit.consume_or_429` | دالة |
 | `أول_أوث_كور_راتيليميت_امسح` | `allauth.core.ratelimit.clear` | دالة |
@@ -115,8 +104,6 @@ pip install django-allauth
 | `أول_أوث_كور_ينتيرنال_ورلكيت_سكريبت_اوار_ريسولف` | `allauth.core.internal.urlkit.script_aware_resolve` | دالة |
 | `أول_أوث_مفا_اب_سيتينجس_اب_سيتينجس` | `allauth.mfa.app_settings.AppSettings` | دالة |
 | `أول_أوث_مفا_تشيكس_سيتينجس_تشيك` | `allauth.mfa.checks.settings_check` | دالة |
-| `أول_أوث_مفا_ميجراتيونس_0002_اوثينتيكاتور_تيميستامبس_ميجراتيون` | `allauth.mfa.migrations.0002_authenticator_timestamps.Migration` | دالة |
-| `أول_أوث_مفا_ميجراتيونس_0003_اوثينتيكاتور_نوع_ونيق_ميجراتيون` | `allauth.mfa.migrations.0003_authenticator_type_uniq.Migration` | دالة |
 | `أول_أوث_مفا_ينتيرنال_كونستانتس_لوجين_ستاج_مفتاح` | `allauth.mfa.internal.constants.LoginStageKey` | دالة |
 | `أول_أوث_هيدليس_اب_سيتينجس_اب_سيتينجس` | `allauth.headless.app_settings.AppSettings` | دالة |
 | `أول_أوث_هيدليس_ابس_هيدليس_إعداد` | `allauth.headless.apps.HeadlessConfig` | دالة |
@@ -148,8 +135,6 @@ pip install django-allauth
 | `أول_أوث_وسيرسيسيونس_ميدليوار_وسير_سيسيونس_ميدليوار` | `allauth.usersessions.middleware.UserSessionsMiddleware` | دالة |
 | `أول_أوث_وسيرسيسيونس_ينتيرنال_وسيرسيسيونكيت_تراك_اكتيفيتي` | `allauth.usersessions.internal.usersessionkit.track_activity` | دالة |
 | `أول_أوث_يدب_ويدك_اب_سيتينجس_اب_سيتينجس` | `allauth.idp.oidc.app_settings.AppSettings` | دالة |
-| `أول_أوث_يدب_ويدك_ميجراتيونس_0002_كلينت_افتراضي_سكوبيس_ميجراتيون` | `allauth.idp.oidc.migrations.0002_client_default_scopes.Migration` | دالة |
-| `أول_أوث_يدب_ويدك_ميجراتيونس_0003_كلينت_الو_وري_ويلدكاردس_ميجراتيون` | `allauth.idp.oidc.migrations.0003_client_allow_uri_wildcards.Migration` | دالة |
 | `أول_أوث_يدب_ويدك_ينتيرنال_بريفات_مفاتيح_بيك_سيجنينج_مفتاح` | `allauth.idp.oidc.internal.private_keys.pick_signing_key` | دالة |
 | `أول_أوث_يدب_ويدك_ينتيرنال_بريفات_مفاتيح_صفّي_مفاتيح` | `allauth.idp.oidc.internal.private_keys.filter_keys` | دالة |
 | `أول_أوث_يدب_ويدك_ينتيرنال_وثليب_وتيلس_جلب_فاليداتور_كونتيكست` | `allauth.idp.oidc.internal.oauthlib.utils.get_validator_context` | دالة |
