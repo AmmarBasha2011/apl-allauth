@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة allauth للغة APL
 
 مصادقة جانغو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `allauth`.
